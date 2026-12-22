@@ -15,10 +15,10 @@ require (
 	k8s.io/apimachinery v0.36.8
 	k8s.io/client-go v0.36.8
 	k8s.io/code-generator v0.36.8
-	knative.dev/eventing v0.51.1-0.20261214095639-8b6461344bda
+	knative.dev/eventing v0.51.1-0.20261221180207-9584c92b531d
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
 	knative.dev/pkg v0.0.0-20261220170905-5c420018d910
-	knative.dev/serving v0.51.1-0.20261219013803-046c47ca9655
+	knative.dev/serving v0.51.1-0.20261221135017-603bfcc03e54
 )
 
 require (
@@ -123,7 +123,7 @@ require (
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260317180543-43fb72c5454a // indirect
 	k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2 // indirect
-	knative.dev/networking v0.0.0-20261127131809-ee53f45ee244 // indirect
+	knative.dev/networking v0.0.0-20261130011615-7a61f29f5033 // indirect
 	sigs.k8s.io/gateway-api v1.5.0 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect
